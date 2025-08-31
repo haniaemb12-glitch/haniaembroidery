@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Hania Embroidery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg1: #0ea5e9;
+      --bg2: #a855f7;
+      --bg3: #f59e0b;
+      --border: rgba(255,255,255,0.15);
+      --box-bg: rgba(255,255,255,0.04);
+      --accent: #22c55e;
+    }
+    * { box-sizing: border-box; margin:0; padding:0 }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: radial-gradient(1200px 600px at 80% -10%, var(--bg2), transparent 60%),
+                  radial-gradient(900px 400px at -10% 20%, var(--bg1), transparent 60%),
+                  radial-gradient(1200px 700px at 50% 120%, var(--bg3), transparent 60%),
+                  #070b14;
+      background-attachment: fixed;
+      line-height: 1.6;
+      padding:20px;
+    }
+    header {
+      text-align:center;
+      padding:20px;
+    }
+    header img {
+      max-width:160px;
+      border-radius:20px;
+      border:2px solid var(--accent);
+      box-shadow:0 0 20px var(--accent);
+    }
+    .grid {
+      display:grid;
+      gap:24px;
+      max-width:900px;
+      margin:auto;
+    }
+    .box {
+      background: var(--box-bg);
+      border:1px solid var(--accent);
+      padding:20px;
+      border-radius:16px;
+      box-shadow:0 0 20px rgba(34,197,94,0.6), inset 0 0 10px rgba(34,197,94,0.3);
+      text-align:center;
+      transition: transform 0.2s, box-shadow 0.3s;
+    }
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow:0 0 30px rgba(34,197,94,0.9), inset 0 0 12px rgba(34,197,94,0.4);
+    }
+    h1,h2 { margin-bottom:10px; }
+    p { color:#e0e0e0; }
+    .big-whatsapp {
+      display:block;
+      background:linear-gradient(135deg,#22c55e,#16a34a);
+      color:#fff;
+      padding:18px 30px;
+      font-size:20px;
+      font-weight:700;
+      border-radius:14px;
+      text-decoration:none;
+      margin:20px auto 0;
+      box-shadow:0 0 25px rgba(34,197,94,0.8);
+      max-width:400px;
+    }
+    footer {
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+      border-top:1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo -->
+  <header>
+    <img src="file:///E:/0/hania%20logo.png" alt="Hania Logo">
+  </header>
+
+  <!-- Grid of Boxes -->
+  <div class="grid">
+    <div class="box">
+      <h1>Welcome to Hania Embroidery</h1>
+      <p>We provide high-quality embroidery services that bring your imagination to life. From logos to custom gifts, every stitch is crafted with passion and precision.</p>
+    </div>
+
+    <div class="box">
+      <h2>💫 Greeting</h2>
+      <p>Hello and welcome! It’s our pleasure to serve you with the best embroidery experience.</p>
+    </div>
+
+    <div class="box">
+      <h2>🙏 Thanks</h2>
+      <p>Thank you for choosing <strong>Hania</strong>. Your trust means everything to us, and we promise to deliver quality that stands out.</p>
+    </div>
+
+    <div class="box">
+      <h2>🛒 Place Your Order</h2>
+      <a href="https://wa.me/923260815652" target="_blank" class="big-whatsapp">📲 Click Here to Order on WhatsApp</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Hania Embroidery. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hania — Products</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root{
+      --bg1: #0ea5e9;
+      --bg2: #a855f7;
+      --bg3: #f59e0b;
+      --ink: #0b1220;
+      --muted: #5b6b8b;
+      --surface: #0f172a;
+      --card: rgba(255,255,255,0.1);
+      --glass: rgba(255,255,255,0.06);
+      --border: rgba(255,255,255,0.15);
+      --accent: #22c55e;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Poppins,system-ui,sans-serif;
+      background: radial-gradient(1200px 600px at 80% -10%, var(--bg2), transparent 60%),
+                  radial-gradient(900px 400px at -10% 20%, var(--bg1), transparent 60%),
+                  radial-gradient(1200px 700px at 50% 120%, var(--bg3), transparent 60%),
+                  #070b14;
+      color:#fff;
+    }
+    .container{max-width:1300px;margin:0 auto;padding:24px}
+    h1{text-align:center;font-size:clamp(28px,4vw,48px);margin-bottom:30px}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+    .product{
+      background:rgba(255,255,255,0.06);
+      border:2px solid rgba(34,197,94,0.4);
+      border-radius:16px;
+      padding:18px;
+      text-align:center;
+      box-shadow:0 0 15px rgba(34,197,94,0.5);
+      transition:transform 0.2s;
+    }
+    .product:hover{transform:translateY(-5px)}
+    .product img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:12px;
+      margin-bottom:12px;
+    }
+    .product h3{margin:8px 0;font-size:18px}
+    .product p{color:#e5e7eb;font-size:13px;min-height:36px}
+    .price{font-weight:700;margin:8px 0;color:#22c55e}
+
+    .btn{
+      display:inline-block;
+      padding:10px 16px;
+      border-radius:10px;
+      background:linear-gradient(135deg,#22c55e,#10b981);
+      color:#0b1220;
+      font-weight:600;
+      border:none;
+      cursor:pointer;
+      text-decoration:none;
+      transition:all 0.2s;
+    }
+    .btn:hover{opacity:0.9}
+
+    .whatsapp-btn{
+      position:fixed;right:20px;bottom:20px;z-index:50;
+      padding:16px 22px;
+      font-size:18px;
+      border:none;
+      border-radius:999px;
+      background:linear-gradient(135deg,#22c55e,#16a34a);
+      color:#fff;font-weight:700;
+      box-shadow:0 0 25px rgba(34,197,94,0.7);
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Our Products</h1>
+    <div class="grid">
+      <!-- Product 1 -->
+      <div class="product"><img src="assets/tshirt.jpg"><h3>Custom T-Shirt</h3><p>High-quality cotton embroidery.</p><div class="price">PKR 1200</div><a href="order.html?product=Custom+T-Shirt&price=1200" class="btn">Buy Now</a></div>
+      <!-- Product 2 -->
+      <div class="product"><img src="assets/cap.jpg"><h3>Embroidered Cap</h3><p>Durable cap with logo.</p><div class="price">PKR 10</div><a href="order.html?product=Embroidered+Cap&price=10" class="btn">Buy Now</a></div>
+      <!-- Product 3 -->
+      <div class="product"><img src="assets/bag.jpg"><h3>Custom Tote Bag</h3><p>Eco-friendly tote with embroidery.</p><div class="price">PKR 1000</div><a href="order.html?product=Custom+Tote+Bag&price=1000" class="btn">Buy Now</a></div>
+      <!-- Product 4 -->
+      <div class="product"><img src="assets/jacket.jpg"><h3>Embroidered Jacket</h3><p>Stylish warm jacket.</p><div class="price">PKR 2500</div><a href="order.html?product=Embroidered+Jacket&price=2500" class="btn">Buy Now</a></div>
+      <!-- Product 5 -->
+      <div class="product"><img src="assets/hoodie.jpg"><h3>Custom Hoodie</h3><p>Comfortable hoodie.</p><div class="price">PKR 2200</div><a href="order.html?product=Custom+Hoodie&price=2200" class="btn">Buy Now</a></div>
+      <!-- Product 6 -->
+      <div class="product"><img src="assets/pillow.jpg"><h3>Embroidered Pillow</h3><p>Perfect for gifts.</p><div class="price">PKR 1500</div><a href="order.html?product=Embroidered+Pillow&price=1500" class="btn">Buy Now</a></div>
+      <!-- Product 7 -->
+      <div class="product"><img src="assets/towel.jpg"><h3>Custom Towel</h3><p>Soft towel embroidery.</p><div class="price">PKR 900</div><a href="order.html?product=Custom+Towel&price=900" class="btn">Buy Now</a></div>
+      <!-- Product 8 -->
+      <div class="product"><img src="assets/keychain.jpg"><h3>Embroidered Keychain</h3><p>Stylish small gift.</p><div class="price">PKR 500</div><a href="order.html?product=Embroidered+Keychain&price=500" class="btn">Buy Now</a></div>
+      <!-- Product 9 -->
+      <div class="product"><img src="assets/shirt.jpg"><h3>Formal Shirt</h3><p>Custom embroidered formal shirt.</p><div class="price">PKR 2000</div><a href="order.html?product=Formal+Shirt&price=2000" class="btn">Buy Now</a></div>
+      <!-- Product 10 -->
+      <div class="product"><img src="assets/blanket.jpg"><h3>Embroidered Blanket</h3><p>Cozy custom blanket.</p><div class="price">PKR 3000</div><a href="order.html?product=Embroidered+Blanket&price=3000" class="btn">Buy Now</a></div>
+      <!-- Product 11 -->
+      <div class="product"><img src="assets/baby.jpg"><h3>Baby Clothes</h3><p>Personalized baby outfits.</p><div class="price">PKR 1500</div><a href="order.html?product=Baby+Clothes&price=1500" class="btn">Buy Now</a></div>
+      <!-- Product 12 -->
+      <div class="product"><img src="assets/apron.jpg"><h3>Custom Apron</h3><p>Kitchen apron embroidery.</p><div class="price">PKR 1200</div><a href="order.html?product=Custom+Apron&price=1200" class="btn">Buy Now</a></div>
+      <!-- Product 13 -->
+      <div class="product"><img src="assets/curtain.jpg"><h3>Embroidered Curtain</h3><p>Elegant home decor.</p><div class="price">PKR 3500</div><a href="order.html?product=Embroidered+Curtain&price=3500" class="btn">Buy Now</a></div>
+      <!-- Product 14 -->
+      <div class="product"><img src="assets/wallet.jpg"><h3>Custom Wallet</h3><p>Leather wallet embroidery.</p><div class="price">PKR 1800</div><a href="order.html?product=Custom+Wallet&price=1800" class="btn">Buy Now</a></div>
+      <!-- Product 15 -->
+      <div class="product"><img src="assets/gloves.jpg"><h3>Embroidered Gloves</h3><p>Warm gloves with style.</p><div class="price">PKR 1000</div><a href="order.html?product=Embroidered+Gloves&price=1000" class="btn">Buy Now</a></div>
+      <!-- Product 16 -->
+      <div class="product"><img src="assets/scarf.jpg"><h3>Custom Scarf</h3><p>Winter scarves embroidery.</p><div class="price">PKR 1300</div><a href="order.html?product=Custom+Scarf&price=1300" class="btn">Buy Now</a></div>
+      <!-- Product 17 -->
+      <div class="product"><img src="assets/socks.jpg"><h3>Embroidered Socks</h3><p>Fun personalized socks.</p><div class="price">PKR 600</div><a href="order.html?product=Embroidered+Socks&price=600" class="btn">Buy Now</a></div>
+      <!-- Product 18 -->
+      <div class="product"><img src="assets/hat.jpg"><h3>Custom Hat</h3><p>Stylish custom hats.</p><div class="price">PKR 900</div><a href="order.html?product=Custom+Hat&price=900" class="btn">Buy Now</a></div>
+      <!-- Product 19 -->
+      <div class="product"><img src="assets/mask.jpg"><h3>Embroidered Mask</h3><p>Protective with design.</p><div class="price">PKR 500</div><a href="order.html?product=Embroidered+Mask&price=500" class="btn">Buy Now</a></div>
+      <!-- Product 20 -->
+      <div class="product"><img src="assets/keyholder.jpg"><h3>Custom Key Holder</h3><p>Decorative embroidery key holder.</p><div class="price">PKR 700</div><a href="order.html?product=Custom+Key+Holder&price=700" class="btn">Buy Now</a></div>
+    </div>
+  </div>
+
+  <button class="whatsapp-btn" onclick="window.open('https://wa.me/923260815652','_blank')">💬 Order on WhatsApp</button>
+</body>
+</html>

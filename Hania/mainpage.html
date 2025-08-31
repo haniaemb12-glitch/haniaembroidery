@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hania — Embroidery & Clothing</title>
+  <meta name="description" content="Custom embroidery services, stylish clothing, and personalized products by Hania." />
+
+  <!-- SEO & Social Sharing -->
+  <meta property="og:title" content="Hania — Embroidery & Clothing" />
+  <meta property="og:description" content="Custom embroidery, patches, and stylish apparel." />
+  <meta property="og:image" content="assets/hania-preview.png" />
+  <meta property="og:url" content="https://yourdomain.com" />
+  <meta name="keywords" content="embroidery, clothing, custom apparel, patches, monogram, Hania embroidery" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+
+  <style>
+    :root{
+      --bg1: #0ea5e9;
+      --bg2: #a855f7;
+      --bg3: #f59e0b;
+      --ink: #0b1220;
+      --muted: #9aa3b2;
+      --surface: #0f172a;
+      --card: rgba(255,255,255,0.1);
+      --glass: rgba(255,255,255,0.06);
+      --border: rgba(255,255,255,0.15);
+      --accent: #22c55e;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+      color:#fff;
+      background: radial-gradient(1200px 600px at 80% -10%, var(--bg2), transparent 60%),
+                  radial-gradient(900px 400px at -10% 20%, var(--bg1), transparent 60%),
+                  radial-gradient(1200px 700px at 50% 120%, var(--bg3), transparent 60%),
+                  #070b14;
+      background-attachment: fixed;
+      line-height:1.6;
+    }
+
+    a{color:#fff;text-decoration:none}
+    .container{max-width:1200px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{
+      position:sticky;top:0;z-index:30;
+      backdrop-filter:saturate(120%) blur(10px);
+      background:linear-gradient( to right, rgba(15,23,42,0.8), rgba(15,23,42,0.4) );
+      border-bottom:1px solid var(--border);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:0.3px}
+    .logo img{width:40px;height:40px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.35)}
+    .pill{display:inline-block;padding:10px 16px;border:1px solid var(--border);border-radius:999px;background:var(--glass)}
+    nav a{padding:10px 14px;border-radius:12px;border:1px solid transparent}
+    nav a:hover{border-color:var(--border);background:var(--glass)}
+
+    /* Hero */
+    .hero{padding:64px 24px 24px}
+    .hero-wrap{display:grid;grid-template-columns:1.1fr 0.9fr;gap:28px;align-items:center}
+    @media (max-width: 900px){.hero-wrap{grid-template-columns:1fr;}}
+    .headline{font-size:clamp(28px,4vw,52px);line-height:1.1;margin:0 0 12px}
+    .sub{color:#e5e7eb;max-width:65ch}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+    .btn{cursor:pointer; padding:14px 18px;border-radius:14px;border:1px solid var(--border);background:linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.06)); font-weight:600}
+    .btn.primary{background:linear-gradient(135deg, #22c55e, #10b981); color:#0b1220;border:none; box-shadow:0 10px 30px rgba(16,185,129,0.35)}
+    .btn.ghost{background:var(--glass)}
+
+    /* Sections */
+    .sec-title{font-size:28px;margin:0 0 12px;font-weight:700}
+
+    /* Two Column + Cards */
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    @media (max-width: 900px){.two-col{grid-template-columns:1fr;}}
+    .card{background:var(--card);padding:20px;border-radius:16px;border:1px solid var(--border);box-shadow:0 6px 18px rgba(0,0,0,0.25)}
+
+    /* Featured Gallery */
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:12px}
+    .gallery-item{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--border);background:var(--glass)}
+    .gallery-item img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+    .gallery-item:hover::after{content:"View";position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,0.35);font-weight:700}
+
+    /* CTA band */
+    .cta-band{margin-top:80px;text-align:center}
+
+    /* Floating WhatsApp and Mail Buttons */
+    .contact-btn{
+      position:fixed;right:18px;bottom:100px;z-index:60;
+      border:none;border-radius:999px;padding:14px 16px;font-weight:700;cursor:pointer;
+      background:linear-gradient(135deg, #38bdf8, #a78bfa); color:#0b1220;
+      box-shadow:0 14px 40px rgba(99,102,241,0.45);
+    }
+    .contact-btn.mail{bottom:60px;background:linear-gradient(135deg,#10b981,#32a852)}
+
+    footer{margin-top:50px;border-top:1px solid var(--border);background:rgba(0,0,0,0.2)}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <img src="file:///E:/0/hania%20logo.png" alt="Hania Logo" />
+        <span class="pill">Hania — Embroidery & Clothing</span>
+      </div>
+      <nav>
+        <a href="mainpage.html">Home</a>
+        <a href="embroidery.html">Embroidery Services</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="home" class="hero">
+    <div class="container hero-wrap">
+      <div>
+        <h1 class="headline">Custom Embroidery & Bold Apparel — made brilliantly for your brand.</h1>
+        <p class="sub">We stitch stories into fabric. From single-piece personalization to bulk orders for teams and events, our vibrant craftsmanship brings your ideas to life with durable, wash-safe finishes.</p>
+        <p class="sub">At <strong>Hania</strong>, we blend modern machinery with artisan detail. Expect neat stitches, rich colors, and quick turnarounds — whether it's caps, polos, totes, or bespoke merch.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="products.html">See Our Work</a>
+          <a class="btn ghost" href="embroidery.html">Explore Services</a>
+        </div>
+      </div>
+      <div>
+        <img src="assets/hero-sample.png" alt="Embroidery Sample" style="width:100%;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.4)" />
+      </div>
+    </div>
+  </main>
+
+  <!-- Featured Gallery Section -->
+  <section class="container" style="margin-top:60px;">
+    <h2 class="sec-title">Featured Work</h2>
+    <p class="sub" style="margin-bottom:12px">A peek at recent projects — logos, monograms, and patches brought to life.</p>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="file:///C:/Users/Admin/Downloads/Blue%20Sea%20Photo%20Collage%20Facebook%20Cover%20(3)%20(1).png" alt="Embroidered cap with logo"></div>
+      <div class="gallery-item"><img src="assets/embroidery2.jpg" alt="Monogrammed tote bag"></div>
+      <div class="gallery-item"><img src="assets/embroidery3.jpg" alt="Custom patch set"></div>
+      <div class="gallery-item"><img src="assets/embroidery4.jpg" alt="Logo on polo shirt"></div>
+      <div class="gallery-item"><img src="assets/embroidery5.jpg" alt="Jacket back embroidery"></div>
+      <div class="gallery-item"><img src="assets/embroidery6.jpg" alt="Colorful threadwork close-up"></div>
+    </div>
+    <div style="text-align:center;margin-top:20px;">
+      <a class="btn ghost" href="products.html">View Full Gallery</a>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="container" style="margin-top:60px;">
+    <h2 class="sec-title">Who We Are</h2>
+    <div class="two-col">
+      <div class="card">
+        <p>Founded with a passion for color and craft, <strong>Hania</strong> is a studio where technology meets touch. We consult on fabric choices, digitize your artwork, and produce crisp embroidery that lasts. From solo creators to corporate teams, we make merch that people actually want to wear.</p>
+        <ul style="margin-top:10px;color:#e5e7eb">
+          <li>Up to 8 colors per design</li>
+          <li>Digitizing assistance included</li>
+          <li>Bulk-friendly pricing & fast delivery</li>
+        </ul>
+        <div class="cta-row"><a class="btn ghost" href="about.html">Read More</a></div>
+      </div>
+      <div class="card" style="padding:0;overflow:hidden">
+        <img src="assets/about-sample.jpg" alt="Team at work on embroidery machine" style="width:100%;height:100%;object-fit:cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action Band -->
+  <section class="container cta-band">
+    <h2 class="sec-title">Ready to start your order?</h2>
+    <p class="sub" style="margin:0 auto 20px;max-width:60ch">Message us on WhatsApp or Email and we’ll help bring your ideas to life with vibrant embroidery and clothing solutions.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn primary" href="https://wa.me/923260815652" target="_blank">WhatsApp Us</a>
+      <a class="btn ghost" href="mailto:hania.emb12@gmail.com">Email Us</a>
+    </div>
+  </section>
+
+  <!-- Floating Buttons -->
+  <button class="contact-btn" onclick="window.open('https://wa.me/923260815652','_blank')">WhatsApp</button>
+  <button class="contact-btn mail" onclick="window.location.href='mailto:hania.emb12@gmail.com'">Email</button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Hania. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

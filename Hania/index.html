@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome to Hania</title>
+  <meta name="description" content="Dive into the world of custom embroidery and bold apparel.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* General Page Reset */
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #9d4edd, #22c55e);
+      background-size: cover;
+      background-attachment: fixed;
+      color: #fff;
+      text-align: center;
+    }
+    
+    /* Pre-home container */
+    .pre-home {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px 50px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+      max-width: 650px;
+      width: 100%;
+      transform: translateY(-30px);
+      animation: floatIn 1s ease-out forwards;
+    }
+    
+    /* Keyframe animation for floating effect */
+    @keyframes floatIn {
+      0% {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    /* Heading style */
+    .headline {
+      font-size: 50px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+      color: #f9fafb;
+    }
+
+    /* Bio Section */
+    .bio {
+      font-size: 20px;
+      font-style: italic;
+      color: #f9fafb;
+      margin: 30px 0;
+    }
+
+    /* Buttons */
+    .btn {
+      padding: 15px 30px;
+      font-size: 18px;
+      background: #38bdf8;
+      color: #0b1220;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin: 12px;
+      display: inline-block;
+    }
+
+    /* Hover effect for buttons */
+    .btn:hover {
+      background: #10b981;
+      transform: translateY(-5px);
+    }
+
+    /* Logo section */
+    .logo {
+      width: 180px;
+      margin-bottom: 30px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    /* Contact section style */
+    .contact-info {
+      margin-top: 40px;
+      font-size: 18px;
+      color: #f9fafb;
+    }
+
+    .contact-info p {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    /* Keyframe animation for fading logo */
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pre-home">
+    <!-- Logo Section -->
+    <img src="file:///E:/0/hania%20logo.png" alt="Hania Logo" class="logo" />
+
+    <!-- Heading Section -->
+    <h1 class="headline">Welcome to the World of Hania</h1>
+    <p>Explore custom embroidery, apparel, and more. Dive into the embroidery world!</p>
+
+    <!-- Bio Section -->
+    <p class="bio">At Hania, we specialize in high-quality custom embroidery services, bringing your designs to life on apparel, accessories, and more. Join us and experience the art of stitching!</p>
+
+    <!-- Contact Information Section with Buttons -->
+    <div class="contact-info">
+      <p><strong>Contact Us:</strong></p>
+      <button class="btn" onclick="window.location.href='mailto:hania.emb12@gmail.com'">Email Us</button>
+      <button class="btn" onclick="window.location.href='https://wa.me/+923260815652'">Message on WhatsApp</button>
+    </div>
+
+    <!-- Button to Dive into Main Page -->
+    <button class="btn" onclick="window.location.href='mainpage.html';">Dive Into the Embroidery World</button>
+  </div>
+
+</body>
+</html>

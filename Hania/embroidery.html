@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hania — Embroidery Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root{
+      --bg1: #0ea5e9;
+      --bg2: #a855f7;
+      --bg3: #f59e0b;
+      --ink: #0b1220;
+      --muted: #5b6b8b;
+      --surface: #0f172a;
+      --card: rgba(255,255,255,0.1);
+      --glass: rgba(255,255,255,0.06);
+      --border: rgba(255,255,255,0.15);
+      --accent: #22c55e;
+      --error: #ef4444;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+      color:#fff;
+      background: radial-gradient(1200px 600px at 80% -10%, var(--bg2), transparent 60%),
+                  radial-gradient(900px 400px at -10% 20%, var(--bg1), transparent 60%),
+                  radial-gradient(1200px 700px at 50% 120%, var(--bg3), transparent 60%),
+                  #070b14;
+      background-attachment: fixed;
+      line-height:1.6;
+    }
+    a{color:#fff;text-decoration:none}
+    .container{max-width:1200px;margin:0 auto;padding:24px}
+    header{
+      position:sticky;top:0;z-index:30;
+      backdrop-filter:saturate(120%) blur(10px);
+      background:linear-gradient( to right, rgba(15,23,42,0.8), rgba(15,23,42,0.4) );
+      border-bottom:1px solid var(--border);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:0.5px}
+    .pill{display:inline-block;padding:10px 16px;border:1px solid var(--border);border-radius:999px;background:var(--glass)}
+    .nav a{padding:10px 14px;border-radius:12px;border:1px solid transparent}
+    .nav a:hover{border-color:var(--border);background:var(--glass)}
+
+    /* Hero */
+    .hero{padding:64px 24px 24px;text-align:center}
+    .headline{font-size:clamp(28px,4vw,48px);line-height:1.2;margin:0 0 12px}
+    .sub{color:#e5e7eb;max-width:70ch;margin:0 auto}
+
+    /* Cards */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:40px}
+    .card{
+      background:var(--glass);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:24px;
+      text-align:left;
+      transition:all 0.3s ease;
+      cursor:pointer;
+    }
+    .card:hover{
+      transform:translateY(-6px);
+      border-color:var(--accent);
+      box-shadow:0 10px 30px rgba(34,197,94,0.35);
+    }
+    .card h3{margin-top:0;font-size:1.4rem}
+    .card p{color:#e2e8f0;font-size:0.95rem}
+
+    /* Floating Buttons */
+    .contact-btn{
+      position:fixed;right:18px;bottom:100px;z-index:60;
+      border:none;border-radius:999px;padding:14px 16px;font-weight:700;cursor:pointer;
+      background:linear-gradient(135deg, #38bdf8, #a78bfa); color:#0b1220;
+      box-shadow:0 14px 40px rgba(99,102,241,0.45);
+    }
+    .contact-btn.mail{
+      bottom:60px;
+      background:linear-gradient(135deg, #10b981, #32a852);
+    }
+
+    footer{margin-top:50px;border-top:1px solid var(--border);background:rgba(0,0,0,0.2);text-align:center;padding:20px}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <span class="pill">Hania — Embroidery & Clothing</span>
+      </div>
+      <nav>
+        <a href="mainpage.html">Home</a>
+        <a href="embroidery.html">Embroidery</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero container">
+    <h1 class="headline">Our Embroidery Services</h1>
+    <p class="sub">From precision logos to full corporate orders, explore our embroidery services crafted with care, color, and creativity.</p>
+  </section>
+
+  <!-- Service Cards -->
+  <section class="container grid">
+    <a href="logo-monogram.html" class="card">
+      <h3>Custom Embroidery</h3>
+      <p>Personalized embroidery for men & women clothing, caps, polos, totes, jackets.</p>
+    </a>
+    <a href="patches.html" class="card">
+      <h3>Patches & Badges</h3>
+      <p>Iron-on or sew-on patches in all shapes and sizes. Perfect for schools, clubs, and brands.</p>
+    </a>
+    <a href="artwork.html" class="card">
+      <h3>Custom Artwork</h3>
+      <p>Transform drawings and digital art into durable, colorful embroidery pieces.</p>
+    </a>
+    <a href="bulk-orders.html" class="card">
+      <h3>Bulk Corporate Orders</h3>
+      <p>Uniforms, events, and team apparel — vibrant, affordable, and delivered on time.</p>
+    </a>
+  </section>
+
+  <!-- Floating WhatsApp and Mail Buttons -->
+  <button class="contact-btn" onclick="window.open('https://wa.me/923260815652', '_blank')">WhatsApp</button>
+  <button class="contact-btn mail" onclick="window.location.href='mailto:hania.emb12@gmail.com'">Email</button>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Hania. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Details - Hania</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      background: radial-gradient(1200px 600px at 80% -10%, #a855f7, transparent 60%),
+                  radial-gradient(900px 400px at -10% 20%, #0ea5e9, transparent 60%),
+                  radial-gradient(1200px 700px at 50% 120%, #f59e0b, transparent 60%),
+                  #070b14;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .form-box {
+      background: rgba(255,255,255,0.05);
+      border: 2px solid rgba(34,197,94,0.4);
+      border-radius: 16px;
+      padding: 30px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 0 25px rgba(34,197,94,0.6);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #22c55e;
+    }
+    label {
+      display: block;
+      margin: 12px 0 6px;
+      font-weight: 600;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid rgba(34,197,94,0.3);
+      border-radius: 10px;
+      background: rgba(255,255,255,0.1);
+      color: white;
+      font-size: 14px;
+    }
+    textarea { resize: none; height: 80px; }
+    .btn {
+      margin-top: 20px;
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(34,197,94,0.7);
+    }
+    .btn:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h1>Order Details</h1>
+    <p id="product-name"><strong>Product:</strong> Loading...</p>
+    <p id="product-price"><strong>Price:</strong> Loading...</p>
+
+    <form id="orderForm">
+      <!-- Hidden fields for product + price -->
+      <input type="hidden" id="hiddenProduct" name="product" value="">
+      <input type="hidden" id="hiddenPrice" name="price" value="">
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" required></textarea>
+
+      <label for="phone">Phone Number</label>
+      <input type="text" id="phone" name="phone" required>
+
+      <label for="email">Email (optional)</label>
+      <input type="email" id="email" name="email">
+
+      <label for="notes">Order Notes</label>
+      <textarea id="notes" name="notes"></textarea>
+
+      <button type="submit" class="btn">Submit Order</button>
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById("orderForm");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(form);
+
+      // Send all details to Formspree
+      await fetch("https://formspree.io/f/mjkerkgv", {
+        method: "POST",
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      // Redirect to Payment Page with Product + Price + Name
+      const product = document.getElementById("hiddenProduct").value;
+      const price = document.getElementById("hiddenPrice").value;
+      const name = formData.get("name");
+
+      window.location.href = `payment.html?product=${encodeURIComponent(product)}&price=${encodeURIComponent(price)}&name=${encodeURIComponent(name)}`;
+    });
+
+    // Load product + price from URL
+    const params = new URLSearchParams(window.location.search);
+    const product = params.get("product");
+    const price = params.get("price");
+
+    if(product){
+      document.getElementById("product-name").innerHTML = "<strong>Product:</strong> " + product;
+      document.getElementById("hiddenProduct").value = product;
+    }
+    if(price){
+      document.getElementById("product-price").innerHTML = "<strong>Price:</strong> " + price;
+      document.getElementById("hiddenPrice").value = price;
+    }
+  </script>
+</body>
+</html>
